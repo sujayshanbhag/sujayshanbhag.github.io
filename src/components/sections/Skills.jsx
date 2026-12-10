@@ -53,11 +53,14 @@ const SkillsContainer = styled.div`
   margin-top: 20px;
   gap: 50px;
   justify-content: center;
+  align-items: stretch;
 `;
 
 const Skill = styled.div`
   width: 100%;
   max-width: 500px;
+  height: 100%;
+  box-sizing: border-box;
   background-color: rgba(17, 25, 40, 0.83);
   border: 1px solid rgba(255, 255, 255, 0.125);
   box-shadow: rgba(23, 92, 230, 0.15) 0px 4px 24px;
